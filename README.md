@@ -61,9 +61,9 @@ docker compose down
 
 ### Upgrading an existing database
 
-The Compose stack uses MariaDB 13.0.2 and enables `MARIADB_AUTO_UPGRADE` so the image runs `mariadb-upgrade` when an existing database requires it. Before starting a newer major version, stop application writes, make a database dump and preserve a cold copy of the MariaDB volume. The image's automatic backup covers the system database only; it does not replace an application-data backup.
+The Compose stack uses MariaDB 13.1.2 and enables `MARIADB_AUTO_UPGRADE` so the image runs `mariadb-upgrade` when an existing database requires it. Before starting a newer MariaDB release series, stop application writes, make a database dump and preserve a cold copy of the MariaDB volume. The image's automatic backup covers the system database only; it does not replace an application-data backup.
 
-Keep the previous image digest and the pre-upgrade backup until the application has been checked. Do not start an older MariaDB image against an upgraded data directory. For rollback, use the old image with the preserved pre-upgrade volume or restore the dump into a separate compatible instance. MariaDB 13.0 is a rolling release; continue tracking its support window when updating the stack.
+Keep the previous image digest and the pre-upgrade backup until the application has been checked. Do not start an older MariaDB image against an upgraded data directory. For rollback, use the old image with the preserved pre-upgrade volume or restore the dump into a separate compatible instance. MariaDB 13.1 is a rolling release; continue tracking its support window when updating the stack.
 
 ## Contribution
 

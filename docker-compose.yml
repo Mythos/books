@@ -16,7 +16,7 @@ services:
             - books
 
     web:
-        image: nginx:1.31.10-alpine@sha256:aceb952b920393b7d0bc7b978927fc283370bea89fb082c6fef0ce18c60f96a9
+        image: nginx:1.31.10-alpine@sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae
         ports:
             - "${APP_FORWARD_PORT:-8080}:80"
         volumes:
@@ -28,7 +28,7 @@ services:
             - books
 
     mariadb:
-        image: mariadb:13.0.2@sha256:54f493ea0d60b621a5bff84e5b20100f8b86b6efa6b79158e04756c5194a5e4d
+        image: mariadb:13.1.2@sha256:b7738e01f283ab4d79d96777a587bb8dc2ad057554a11231e7c8d363a5892e6d
         ports:
             - "${DB_FORWARD_PORT:-3306}:3306"
         environment:
