@@ -15,7 +15,7 @@
         "laravel/framework": "13.45.0",
         "laravel/sanctum": "4.5.0",
         "laravel/tinker": "3.2.0",
-        "laravel/ui": "4.6.3",
+        "laravel/ui": "4.6.4",
         "livewire/livewire": "4.4.11",
         "nicebooks/isbn": "0.8.45",
         "php-flasher/flasher": "2.6.3",
