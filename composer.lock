@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "ab4488b2be6dcd0ca92563bdca520df3",
+    "content-hash": "f2bca744955a82f5088f053de363341b",
     "packages": [
         {
             "name": "brick/math",
@@ -2857,16 +2857,16 @@
         },
         {
             "name": "nicebooks/isbn",
-            "version": "0.8.45",
+            "version": "0.8.47",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nicebooks-com/isbn.git",
-                "reference": "1c18fa048953fa5756fab8c1744aef228799331c"
+                "reference": "a28184d4a51348e628e25992a8d3ec771c8426ce"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nicebooks-com/isbn/zipball/1c18fa048953fa5756fab8c1744aef228799331c",
-                "reference": "1c18fa048953fa5756fab8c1744aef228799331c",
+                "url": "https://api.github.com/repos/nicebooks-com/isbn/zipball/a28184d4a51348e628e25992a8d3ec771c8426ce",
+                "reference": "a28184d4a51348e628e25992a8d3ec771c8426ce",
                 "shasum": ""
             },
             "require": {
@@ -2874,7 +2874,7 @@
             },
             "require-dev": {
                 "brick/varexporter": "~0.7.0",
-                "carthage-software/mago": "1.50.0",
+                "carthage-software/mago": "1.61.0",
                 "ext-dom": "*",
                 "php-coveralls/php-coveralls": "^2.5.2",
                 "phpunit/phpunit": "^11.5"
@@ -2900,10 +2900,10 @@
             ],
             "support": {
                 "issues": "https://github.com/nicebooks-com/isbn/issues",
-                "source": "https://github.com/nicebooks-com/isbn/tree/0.8.45"
+                "source": "https://github.com/nicebooks-com/isbn/tree/0.8.47"
             },
-            "time": "2026-12-05T08:29:57+00:00",
-            "published-time": "2026-12-05T08:30:03+00:00"
+            "time": "2026-12-11T15:51:45+00:00",
+            "published-time": "2026-12-11T15:51:52+00:00"
         },
         {
             "name": "nikic/php-parser",
