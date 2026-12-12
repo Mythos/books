@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "ab4488b2be6dcd0ca92563bdca520df3",
+    "content-hash": "b98bd142dfb02bef6d87afba3a24e085",
     "packages": [
         {
             "name": "brick/math",
@@ -2407,16 +2407,16 @@
         },
         {
             "name": "livewire/livewire",
-            "version": "v4.4.11",
+            "version": "v4.4.12",
             "source": {
                 "type": "git",
                 "url": "https://github.com/livewire/livewire.git",
-                "reference": "53f6c77b796cd7eb310300875afa877cfdf86bf5"
+                "reference": "95088069cfd8f648769c4b326395a38b893bf5b0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/livewire/livewire/zipball/53f6c77b796cd7eb310300875afa877cfdf86bf5",
-                "reference": "53f6c77b796cd7eb310300875afa877cfdf86bf5",
+                "url": "https://api.github.com/repos/livewire/livewire/zipball/95088069cfd8f648769c4b326395a38b893bf5b0",
+                "reference": "95088069cfd8f648769c4b326395a38b893bf5b0",
                 "shasum": ""
             },
             "require": {
@@ -2471,7 +2471,7 @@
             "description": "A front-end framework for Laravel.",
             "support": {
                 "issues": "https://github.com/livewire/livewire/issues",
-                "source": "https://github.com/livewire/livewire/tree/v4.4.11"
+                "source": "https://github.com/livewire/livewire/tree/v4.4.12"
             },
             "funding": [
                 {
@@ -2479,8 +2479,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-01T16:01:54+00:00",
-            "published-time": "2026-12-02T16:37:23+00:00"
+            "time": "2026-12-07T16:18:20+00:00",
+            "published-time": "2026-12-07T18:49:01+00:00"
         },
         {
             "name": "monolog/monolog",
