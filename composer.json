@@ -10,7 +10,7 @@
     "require": {
         "php": "8.5.13",
         "guzzlehttp/guzzle": "8.7.0",
-        "intervention/image": "4.4.3",
+        "intervention/image": "4.4.4",
         "jantinnerezo/livewire-alert": "4.2.0",
         "laravel/framework": "13.46.0",
         "laravel/sanctum": "4.5.0",
