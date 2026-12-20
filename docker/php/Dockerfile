@@ -1,4 +1,4 @@
-FROM php:8.5.13-fpm-bookworm@sha256:b339335d5afbf13a15433bfb93fc3030942c7f922b512fe4dd2341854c825daa
+FROM php:8.5.14-fpm-bookworm@sha256:7ee47e005c25ffcc7df2d82b3fd6f9f49dd37abadfda293d6550d5a654f45330
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \

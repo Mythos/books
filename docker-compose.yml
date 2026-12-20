@@ -16,7 +16,7 @@ services:
             - books
 
     web:
-        image: nginx:1.31.11-alpine@sha256:05bbdd396baa23e1a0d84ea5d8794b5fc2ff3f1039570159041fd859d7fec96e
+        image: nginx:1.31.11-alpine@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8
         ports:
             - "${APP_FORWARD_PORT:-8080}:80"
         volumes:
@@ -71,7 +71,7 @@ services:
             - books
 
     node:
-        image: node:26.15.0-bookworm@sha256:b355f0cc26c413eda7a4e04be3d14a992b5aa37ee2a5d772f626f01f77c47255
+        image: node:26.15.1-bookworm@sha256:46b1474ea201f33d5e7e48161021d9951de265d886ec0e638ebfb430ac3e84be
         profiles:
             - assets
         working_dir: /var/www/html
