@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "0bd59aedd60a1474a06d620092a4e6e1",
+    "content-hash": "67cbde8409a9cf97e3b3bfefd59e3028",
     "packages": [
         {
             "name": "brick/math",
@@ -2857,16 +2857,16 @@
         },
         {
             "name": "nicebooks/isbn",
-            "version": "0.8.47",
+            "version": "0.8.48",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nicebooks-com/isbn.git",
-                "reference": "a28184d4a51348e628e25992a8d3ec771c8426ce"
+                "reference": "3eb03bf275873655825bdacac41a22e1c724ece4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nicebooks-com/isbn/zipball/a28184d4a51348e628e25992a8d3ec771c8426ce",
-                "reference": "a28184d4a51348e628e25992a8d3ec771c8426ce",
+                "url": "https://api.github.com/repos/nicebooks-com/isbn/zipball/3eb03bf275873655825bdacac41a22e1c724ece4",
+                "reference": "3eb03bf275873655825bdacac41a22e1c724ece4",
                 "shasum": ""
             },
             "require": {
@@ -2900,10 +2900,10 @@
             ],
             "support": {
                 "issues": "https://github.com/nicebooks-com/isbn/issues",
-                "source": "https://github.com/nicebooks-com/isbn/tree/0.8.47"
+                "source": "https://github.com/nicebooks-com/isbn/tree/0.8.48"
             },
-            "time": "2026-12-11T15:51:45+00:00",
-            "published-time": "2026-12-11T15:51:52+00:00"
+            "time": "2026-12-18T05:57:28+00:00",
+            "published-time": "2026-12-18T05:57:34+00:00"
         },
         {
             "name": "nikic/php-parser",
