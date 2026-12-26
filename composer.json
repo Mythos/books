@@ -9,7 +9,7 @@
     "license": "MIT",
     "require": {
         "php": "8.6.1",
-        "guzzlehttp/guzzle": "8.8.1",
+        "guzzlehttp/guzzle": "8.9.0",
         "intervention/image": "4.4.4",
         "jantinnerezo/livewire-alert": "4.2.0",
         "laravel/framework": "13.49.0",
