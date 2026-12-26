@@ -1,4 +1,4 @@
-FROM php:8.5.14-fpm-bookworm@sha256:7ee47e005c25ffcc7df2d82b3fd6f9f49dd37abadfda293d6550d5a654f45330
+FROM php:8.6.1-fpm-bookworm@sha256:fe7829b20fac2aa8cf4465eb1f8405f786ed6d597fba7e53040c0c74de3225fd
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \
@@ -20,8 +20,14 @@ RUN apt-get update \
         pcntl \
         pdo_mysql \
         zip \
-    && pecl install redis-6.3.0 \
-    && docker-php-ext-enable redis \
+    && curl -fsSL https://pecl.php.net/get/redis-6.4.0.tgz -o /tmp/redis.tgz \
+    && echo 'd57629a0f312a0b5e6ff7c8b68c57774c743904682ee0e7ac13a2f050cd1a97a  /tmp/redis.tgz' | sha256sum -c - \
+    && docker-php-source extract \
+    && mkdir -p /usr/src/php/ext/redis \
+    && tar -xzf /tmp/redis.tgz -C /usr/src/php/ext/redis --strip-components=1 redis-6.4.0 \
+    && docker-php-ext-install -j"$(nproc)" redis \
+    && docker-php-source delete \
+    && rm -f /tmp/redis.tgz \
     && apt-get clean \
     && rm -rf /var/lib/apt/lists/*
 
