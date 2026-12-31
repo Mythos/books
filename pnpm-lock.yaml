@@ -189,14 +189,14 @@ importers:
   .:
     devDependencies:
       '@ericblade/quagga2':
-        specifier: 1.14.1
-        version: 1.14.1
+        specifier: 1.15.0
+        version: 1.15.0
       '@flasher/flasher':
-        specifier: 2.2.0
-        version: 2.2.0
+        specifier: 2.6.5
+        version: 2.6.5
       '@flasher/flasher-toastr':
-        specifier: 2.2.0
-        version: 2.2.0(@flasher/flasher@2.2.0)(toastr@2.1.4)
+        specifier: 2.6.5
+        version: 2.6.5(@flasher/flasher@2.6.5)(toastr@2.1.4)
       '@fortawesome/fontawesome-free':
         specifier: 7.3.1
         version: 7.3.1
@@ -239,18 +239,18 @@ packages:
   '@emnapi/runtime@1.11.3':
     resolution: {integrity: sha512-Xz4Tpyki7XyrpbUK1jR1AhdAdaXyhhY4lZ3neLodmhpuWfy2PAQN5B46sAiU4liOXGLkHypn/qU+jvfWSCYYLA==}
 
-  '@ericblade/quagga2@1.14.1':
-    resolution: {integrity: sha512-zTkoJTiL4zY0dnAggtdeH0InEI9TlZgUTx0qWc5raSD64B7NQ+O2V9vAfZ4b9g2FkD1L4rQQVUPJnuy36cjTFw==}
+  '@ericblade/quagga2@1.15.0':
+    resolution: {integrity: sha512-k0DzWK+bivx+NWqSHFZLaWt6oWqzLqfarTqFj5ZoMMqDcp7RjPacIDqoxsqJ8wLapVbqUibrKFl+yNkEWSOnfQ==}
     engines: {node: '>= 20.0'}
 
-  '@flasher/flasher-toastr@2.2.0':
-    resolution: {integrity: sha512-OLiHUs1HJIyNj9Ud8hmzPj+olFYLJ367iUWfqIpIhFiaDVRY2Lk1GI4iL3o8elyhok/k5kBpQBP1kWTXwELsfQ==}
+  '@flasher/flasher-toastr@2.6.5':
+    resolution: {integrity: sha512-/gsVc8vDsS37AUwtWOMS0vE8ut+Ipxn+SnldXdvTCgAwEvTWLbvfFeHcNQknNMhK/A6bey/jhAWEqe8Chyf9bA==}
     peerDependencies:
-      '@flasher/flasher': ^2.2.0
+      '@flasher/flasher': ^2.6.5
       toastr: ^2.1.4
 
-  '@flasher/flasher@2.2.0':
-    resolution: {integrity: sha512-wyTAKGtVAmqH+irZHiYjfTuMlJ9Fx4D63MJTiNFdOaXOmBJDO5LKoFzwXuocao03kiYRTcAPGrwLnN/j1NAO/Q==}
+  '@flasher/flasher@2.6.5':
+    resolution: {integrity: sha512-DG7wVpnlOdX2P26G4nTQiWVnBa/tmS5tHZQWFn2D/Ng8mfQSj/Y3HQaR39Pl3JvGQudksQeTXjS7H3ygbX1uCw==}
 
   '@fortawesome/fontawesome-free@7.3.1':
     resolution: {integrity: sha512-wmglKKPDIkgV3aWlZzWECCPoGIkYCulzBwxG9+w7rc5BGapZ6cPMpoPOT8k36J0Ni7PPX6c/rsoMWfS4d1MUMg==}
@@ -418,8 +418,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@kurkle/color@0.6.6':
-    resolution: {integrity: sha512-Bd1NjGyoe27ExXRIBu13YymFP6k/wFxpUkX97Z3RlofLFV43nECB2G8vETZzcZzz2Ct2oRzwYElX65lxyi5UNg==}
+  '@kurkle/color@0.6.7':
+    resolution: {integrity: sha512-haXpREVo4Yu/30qaeJrB955ArXRQWMtI+mtcGfxOwsq2awXMM5kaYzatnsfbVYKhMOucQ9zzMhNCEQn6jGE7LQ==}
 
   '@oxc-project/types@0.164.0':
     resolution: {integrity: sha512-1JjEcP70HexWwqyVcprAljkmeuPuX455ayiUrqnbXEt3NeN/N0+qxCkln3Gywccyd625TfmrqY3nwoLyKO6r6g==}
@@ -906,7 +906,7 @@ snapshots:
       tslib: 2.9.1
     optional: true
 
-  '@ericblade/quagga2@1.14.1':
+  '@ericblade/quagga2@1.15.0':
     dependencies:
       gl-matrix: 3.4.4
     optionalDependencies:
@@ -916,12 +916,12 @@ snapshots:
     transitivePeerDependencies:
       - '@types/node'
 
-  '@flasher/flasher-toastr@2.2.0(@flasher/flasher@2.2.0)(toastr@2.1.4)':
+  '@flasher/flasher-toastr@2.6.5(@flasher/flasher@2.6.5)(toastr@2.1.4)':
     dependencies:
-      '@flasher/flasher': 2.2.0
+      '@flasher/flasher': 2.6.5
       toastr: 2.1.4
 
-  '@flasher/flasher@2.2.0': {}
+  '@flasher/flasher@2.6.5': {}
 
   '@fortawesome/fontawesome-free@7.3.1': {}
 
@@ -1032,7 +1032,7 @@ snapshots:
   '@img/sharp-win32-x64@0.35.6':
     optional: true
 
-  '@kurkle/color@0.6.6': {}
+  '@kurkle/color@0.6.7': {}
 
   '@oxc-project/types@0.164.0': {}
 
@@ -1156,7 +1156,7 @@ snapshots:
 
   chart.js@4.6.4:
     dependencies:
-      '@kurkle/color': 0.6.6
+      '@kurkle/color': 0.6.7
 
   chokidar@5.0.0:
     dependencies:

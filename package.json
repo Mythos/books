@@ -12,9 +12,9 @@
         "production": "vite build"
     },
     "devDependencies": {
-        "@ericblade/quagga2": "1.14.1",
-        "@flasher/flasher": "2.2.0",
-        "@flasher/flasher-toastr": "2.2.0",
+        "@ericblade/quagga2": "1.15.0",
+        "@flasher/flasher": "2.6.5",
+        "@flasher/flasher-toastr": "2.6.5",
         "@fortawesome/fontawesome-free": "7.3.1",
         "bootstrap": "5.3.9",
         "chart.js": "4.6.4",
