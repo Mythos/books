@@ -225,8 +225,8 @@ importers:
         specifier: 1.3.0
         version: 1.3.0(@popperjs/core@2.11.8)
       sweetalert2:
-        specifier: 11.26.39
-        version: 11.26.39
+        specifier: 11.27.0
+        version: 11.27.0
       toastr:
         specifier: 2.1.4
         version: 2.1.4
@@ -837,8 +837,8 @@ packages:
     resolution: {integrity: sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==}
     engines: {node: '>=6.0.0'}
 
-  sweetalert2@11.26.39:
-    resolution: {integrity: sha512-PL30w1rx72t5CR9uhZCxotJuroTGo/YWUpo2EN8SlebGozhASmm8NTfW7Qi0hyt7uRArV1rtAU2RnCzhBLeqrQ==}
+  sweetalert2@11.27.0:
+    resolution: {integrity: sha512-Lo5SaVI1xnjrh6R1SNsg4mnd/Qn/UHqlfoDSkxFF8JPribw+vdTNUNmxdPL96ASHe6lV9cLIaF3QBKnXHfjjlw==}
 
   tinyglobby@0.2.17:
     resolution: {integrity: sha512-wXR/dYpcqKmfWpEdZjiKJOwCNFndD0DMnrW/cYjVGttEkBfVgcLFHoNrlj47mjOVic9yyNu65alsgF4NQyTa2g==}
@@ -1373,7 +1373,7 @@ snapshots:
 
   source-map-js@1.3.0: {}
 
-  sweetalert2@11.26.39: {}
+  sweetalert2@11.27.0: {}
 
   tinyglobby@0.2.17:
     dependencies:
