@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "d12615fb9b03624fa4aeecef910f5e85",
+    "content-hash": "fce387281dbb6720527614449c663da5",
     "packages": [
         {
             "name": "brick/math",
@@ -3038,16 +3038,16 @@
         },
         {
             "name": "php-flasher/flasher",
-            "version": "v2.6.3",
+            "version": "v2.6.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-flasher/flasher.git",
-                "reference": "d4fc291ddedfb0a5b8359ebf6a2bc6a69d8a8b39"
+                "reference": "7f19d5079e61f96febfebfcd44f37272918e5d06"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-flasher/flasher/zipball/d4fc291ddedfb0a5b8359ebf6a2bc6a69d8a8b39",
-                "reference": "d4fc291ddedfb0a5b8359ebf6a2bc6a69d8a8b39",
+                "url": "https://api.github.com/repos/php-flasher/flasher/zipball/7f19d5079e61f96febfebfcd44f37272918e5d06",
+                "reference": "7f19d5079e61f96febfebfcd44f37272918e5d06",
                 "shasum": ""
             },
             "require": {
@@ -3095,8 +3095,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-08-31T13:38:50+00:00",
-            "published-time": "2026-08-31T13:40:55+00:00"
+            "time": "2027-01-01T14:49:23+00:00",
+            "published-time": "2027-01-01T14:51:02+00:00"
         },
         {
             "name": "php-flasher/flasher-laravel",
